@@ -1,0 +1,16 @@
+name: flyrank-capstone-imagerelevance
+run: uvicorn app.main:app --host 0.0.0.0 --port 8000
+seed: python scripts/seed_corpus.py
+process: python scripts/process_corpus.py
+test: python tests/test_core.py
+base_url: http://localhost:8000
+endpoints:
+  - GET /health
+  - GET /images
+  - GET /posts
+  - GET /posts/{post_id}/suggestion
+  - POST /match/check
+  - POST /suggestions/{suggestion_id}/approve
+  - POST /suggestions/{suggestion_id}/reject
+  - GET /suggestions/{suggestion_id}
+  - GET /costs

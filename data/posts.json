@@ -1,0 +1,62 @@
+[
+  {
+    "title": "The behavior of red foxes",
+    "body": "Red foxes are adaptable hunters that thrive near forests and open fields, hunting small mammals mostly at dawn and dusk.",
+    "category": "fox"
+  },
+  {
+    "title": "Why wolves travel in packs",
+    "body": "Wolf packs cooperate to hunt large prey and defend territory across the forest.",
+    "category": "wolf"
+  },
+  {
+    "title": "Training a new puppy",
+    "body": "A friendly dog learns basic commands fastest with short, consistent daily sessions.",
+    "category": "dog"
+  },
+  {
+    "title": "Bears preparing for winter",
+    "body": "A large bear spends autumn eating heavily before entering its den for the winter.",
+    "category": "bear"
+  },
+  {
+    "title": "Deer grazing at dawn",
+    "body": "Deer with tall antlers graze at the edge of the forest in the early morning light.",
+    "category": "deer"
+  },
+  {
+    "title": "Understanding Vulpes vulpes",
+    "body": "Vulpes vulpes, the scientific name for the common fox, is found across most of the northern hemisphere.",
+    "category": "fox"
+  },
+  {
+    "title": "The gray coat of Canis lupus",
+    "body": "Canis lupus, better known as the gray wolf, ranges across forests and tundra alike.",
+    "category": "wolf"
+  },
+  {
+    "title": "A companion for city apartments",
+    "body": "A small, friendly companion animal adjusts well to apartment life with daily walks.",
+    "category": "dog"
+  },
+  {
+    "title": "Ursidae in North America",
+    "body": "Members of Ursidae, the bear family, include some of the largest land predators in North America.",
+    "category": "bear"
+  },
+  {
+    "title": "Cervidae and their antlers",
+    "body": "Cervidae, the deer family, are known for antlers that are shed and regrown every year.",
+    "category": "deer"
+  },
+  {
+    "title": "A history of house pets",
+    "body": "Long before modern breeds, early domestic dogs already lived closely alongside people.",
+    "category": "dog"
+  },
+  {
+    "title": "Recipes for a weekend picnic",
+    "body": "A simple picnic works best with food that travels well and needs no reheating.",
+    "category": null
+  }
+]
